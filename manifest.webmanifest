@@ -1,0 +1,15 @@
+{
+  "name": "だんごカード · 일본어 JLPT 학습",
+  "short_name": "だんごカード",
+  "description": "JLPT N5~N1 일본어 단어·독해·한자 학습 웹앱",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#16224C",
+  "theme_color": "#16224C",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
